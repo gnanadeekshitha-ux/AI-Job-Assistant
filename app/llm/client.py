@@ -4,7 +4,7 @@ import json
 import logging
 import re
 
-from config import get_settings
+from ..config import get_settings
 
 log = logging.getLogger(__name__)
 

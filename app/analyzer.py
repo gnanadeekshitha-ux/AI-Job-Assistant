@@ -3,14 +3,14 @@
 import logging
 from datetime import datetime, timezone
 
-from llm.client import complete_json
-from llm.prompts import (
+from .llm.client import complete_json
+from .llm.prompts import (
     INTERVIEW_PREP_SYSTEM,
     INTERVIEW_PREP_USER,
     RESUME_ANALYSIS_SYSTEM,
     RESUME_ANALYSIS_USER,
 )
-from models import AnalyzeResponse, InterviewPrepResult, ResumeAnalysisResult
+from .models import AnalyzeResponse, InterviewPrepResult, ResumeAnalysisResult
 
 log = logging.getLogger(__name__)
 

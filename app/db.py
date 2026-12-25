@@ -4,7 +4,7 @@ import json
 import sqlite3
 from datetime import datetime, timezone
 
-from config import DATA_DIR, DB_PATH
+from .config import DATA_DIR, DB_PATH
 
 
 def _connect():

@@ -8,11 +8,11 @@ from fastapi import FastAPI, File, Form, HTTPException, Request, UploadFile
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 
-from analyzer import analyze_resume_text
-from config import ALLOWED_RESUME_EXTENSIONS, ROLE_GROUPS, STATIC_DIR, TARGET_ROLES, get_settings
-from db import get_latest, init_db, save_analysis
-from models import AnalyzeResponse, HealthResponse, RoleGroup, RolesResponse
-from resume_parser import extract_text, file_extension
+from .analyzer import analyze_resume_text
+from .config import ALLOWED_RESUME_EXTENSIONS, ROLE_GROUPS, STATIC_DIR, TARGET_ROLES, get_settings
+from .db import get_latest, init_db, save_analysis
+from .models import AnalyzeResponse, HealthResponse, RoleGroup, RolesResponse
+from .resume_parser import extract_text, file_extension
 
 logging.basicConfig(level=logging.INFO)
 log = logging.getLogger(__name__)
