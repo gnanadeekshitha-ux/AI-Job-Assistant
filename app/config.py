@@ -51,7 +51,7 @@ class Settings:
         self.gemini_api_key = os.getenv("GEMINI_API_KEY", "")
         self.openai_api_key = os.getenv("OPENAI_API_KEY", "")
         self.llm_provider = os.getenv("LLM_PROVIDER", "gemini").lower()
-        self.model = os.getenv("MODEL", "gemini-2.0-flash")
+        self.model = os.getenv("MODEL", "gemini-3.8-flash")
         self.max_upload_mb = int(os.getenv("MAX_UPLOAD_MB", "5"))
         self.log_level = os.getenv("LOG_LEVEL", "INFO")
         self.rate_limit_seconds = int(os.getenv("RATE_LIMIT_SECONDS", "60"))
